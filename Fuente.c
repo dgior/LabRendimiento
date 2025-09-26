@@ -34,7 +34,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/time.h>
-#include "modulo.h"
+#include "Interfaz.h"
 
 
 int main(int argc, char *argv[]) {
